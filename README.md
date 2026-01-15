@@ -43,7 +43,7 @@ It implements secure CRUD operations with **JWT Authentication**, filtering, pag
 
 ### 1) Clone / Download
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/guptakushal03/habot-employee-api.git
 cd habot-employee-api
 ```
 
@@ -104,8 +104,8 @@ python manage.py runserver
 Example request body:
 ```json
 {
-  "username": "admin",
-  "password": "password"
+  "username": "superuser_username",
+  "password": "superuser_password"
 }
 ```
 
